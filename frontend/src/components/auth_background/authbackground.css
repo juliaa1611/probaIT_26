@@ -1,0 +1,23 @@
+.turtle {
+    height: 500px;
+    position: absolute;
+    z-index: -1;
+    left: 100px;
+    top: 150px;
+}
+
+.gang {
+    position: absolute;
+    height: 300px;
+    z-index: -1;
+    top: 655px;
+    left: 100px;
+}
+
+.selfie {
+    position: absolute;
+    height: 750px;
+    z-index: -1;
+    right: 0px;
+    bottom: 0px;
+}
