@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.login-container {
+    height: 603px;
+    width: 600px;
+    background-color: #2B4ED6;
+    border-radius: 5%;
+    align-items: center;
+}
+
+.title-wrapper {
+    color: white;
+    text-align: center;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 26px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    margin-top: 60px;
+}
+
+.login-container .button-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 25%;
+}
+
+.login-container .button-wrapper button{
+    width: 40%;
+    height: 40%;
+    border: none;
+    border-radius: 10px;
+    background-color: #322E33;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    margin-top: 0px;
+    cursor: pointer;
+}
+
+.login-container .inputs-wrapper {
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    width: 75%;
+    justify-content: space-around;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.login-container .input-wrapper {
+    margin-top: 0px;
+}
+
+.text-wrapper {
+    color: white;
+    text-align: center;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    margin-top: 60px;
+    margin-top: 0px;
+    cursor: pointer;
+}
+
+.text-container {
+    height: 100px;
+    width: 550px;
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    flex-direction: column;
+    justify-content: space-around;
+}
